@@ -1,57 +1,86 @@
 <div align="center">
 
-# ¡Hola! Soy Santiago Castaño Loaiza 👋
+# ¡Hola! Soy Santiago Castaño Loaiza <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px">
 
-### Ingeniería Electrónica (UdeA) · Investigador en [GEPAR](https://www.udea.edu.co/)
-**Visión por Computador · Edge AI · Sistemas Embebidos · Robótica (ROS 2) · Diseño PCB**
+<a href="https://github.com/santiagoLoaiza10">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=10B981&center=true&vCenter=true&width=760&lines=Ingenier%C3%ADa+Electr%C3%B3nica+%40+Universidad+de+Antioquia;Investigador+%40+Grupo+GEPAR;Visi%C3%B3n+por+Computador+%7C+Edge+AI+%7C+Rob%C3%B3tica+(ROS+2);Sistemas+Embebidos+%7C+Dise%C3%B1o+PCB+%7C+Software+DNDA" alt="Typing SVG" />
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-LINKEDIN)
-[![CvLAC](https://img.shields.io/badge/CvLAC-Minciencias-1B5E20?style=for-the-badge&logo=googlescholar&logoColor=white)](https://TU-CVLAC)
-[![Email](https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU-CORREO)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-LINKEDIN)
+[![CvLAC](https://img.shields.io/badge/CvLAC_Minciencias-%231B5E20.svg?style=for-the-badge&logo=googlescholar&logoColor=white)](https://TU-CVLAC)
+[![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU-CORREO)
+![Visitas](https://komarev.com/ghpvc/?username=santiagoLoaiza10&label=Visitas&color=0e75b6&style=for-the-badge)
 
 </div>
 
 ---
 
-### Sobre mí
-Soy estudiante de últimos semestres de **Ingeniería Electrónica en la Universidad de Antioquia (UdeA)** e investigador en el **Grupo de Investigación GEPAR**. Me enfoco en llevar algoritmos de **Inteligencia Artificial, Visión por Computador y Robótica** del laboratorio a prototipos físicos reales, integrando hardware embebido, diseño de PCBs y software de escritorio/móvil.
+### `whoami.py`
 
-> **Nota sobre Propiedad Intelectual:** Varios de los proyectos desarrollados junto al grupo **GEPAR** cuentan con **registro de software ante la DNDA** y pertenecen a la **Universidad de Antioquia**. Por esta razón, sus repositorios en mi perfil presentan la arquitectura técnica, resultados, demostraciones y mi contribución como co-desarrollador sin exponer el código fuente propietario.
+```python
+class SantiagoCastano:
+    def __init__(self):
+        self.universidad = "Universidad de Antioquia (UdeA)"
+        self.programa = "Ingeniería Electrónica"
+        self.grupo_investigacion = "GEPAR (Grupo de Estudio en Procesamiento de Señales, Automatización y Robótica)"
+        self.ubicacion = "Medellín, Colombia"
+        self.enfoque = [
+            "Visión por Computador & Deep Learning (Edge AI)",
+            "Sistemas Embebidos, Telemetría & Diseño PCB",
+            "Robótica Autónoma (ROS 2 / micro-ROS)",
+            "Software de Escritorio & Móvil Industrial (PyQt5 / Android Kotlin)"
+        ]
+        self.propiedad_intelectual = [
+            "Trash Selector (Software registrado DNDA - UdeA)",
+            "Visual Meter (Software registrado DNDA - UdeA)",
+            "Phoenix Ground Station (Software registrado DNDA - UdeA)"
+        ]
+```
+
+> **Propiedad Intelectual:** Los proyectos desarrollados en conjunto con el grupo **GEPAR** pertenecen a la **Universidad de Antioquia** y cuentan con registro formal ante la **DNDA**. Por ello, los repositorios showcase de mi perfil documentan la arquitectura, decisiones de ingeniería, resultados y mi contribución como co-desarrollador sin publicar el código fuente propietario.
 
 ---
 
 ### Proyectos Destacados (GEPAR — UdeA)
 
-| Proyecto | Área | Tecnologías Clave | Destacado |
+| Proyecto | Área | Tecnologías | Hito / Resultado |
 | :--- | :--- | :--- | :--- |
-| **Trash Selector** | Edge AI & Visión por Computador | Python, TensorFlow/Keras (MobileNetV2), CanMV K230, UART, PyQt5 | Clasificación de residuos en tiempo real (float32 en PC + cámara K230) · Software registrado DNDA |
-| **Visual Meter** | Visión Artificial & Metrología Móvil | Kotlin, Android, OpenCV, YDLidar GS2 | Medición dimensional asistida para entorno industrial · *Renault Transformation Day 2026* · Software registrado DNDA |
-| **Phoenix CanSat (Team #1007)** | Aeroespacial, Telemetría & Hardware | Python, PyQt5, PyQtGraph, XBee, Eagle, FlatCAM (CNC) | Estación terrena en tiempo real, PCBs de 2 pisos y Recovery Beacon · *CanSat Competition 2026* · Software registrado DNDA |
-| **SmartCar** | Robótica Autónoma | ROS 2, micro-ROS, Python, Arduino, Fusión de Sensores | Arquitectura de navegación autónoma y control por nodos ROS 2 |
-| **Antares CanSat 2027** | Aeroespacial *(en desarrollo)* | Python, Sistemas Embebidos, Telemetría | Misión PocketQube — Equipo Antares (GEPAR) |
+| **Trash Selector** | Edge AI & Visión por Computador | Python, TensorFlow/Keras (MobileNetV2), CanMV K230, UART, PyQt5 | Clasificador de residuos en vivo (`float32` en PC + cámara K230, Active Learning) · **Registro DNDA** |
+| **Visual Meter** | Visión Artificial & Metrología | Kotlin, Android, OpenCV, YDLidar GS2 | Medición dimensional asistida para entorno industrial · **Renault Transformation Day 2026** · **Registro DNDA** |
+| **Phoenix CanSat (#1007)** | Aeroespacial & Telemetría | Python, PyQt5, PyQtGraph, XBee, Eagle, FlatCAM (CNC) | Estación terrena en tiempo real, PCBs 2 pisos y Recovery Beacon · **CanSat Competition 2026** · **Registro DNDA** |
+| **SmartCar** | Robótica Autónoma | ROS 2, micro-ROS, Python, Arduino | Navegación autónoma, control y fusión de sensores por nodos ROS 2 |
+| **Antares CanSat 2027** | Aeroespacial *(en curso)* | Python, Embebidos, Telemetría | Misión PocketQube — Equipo Antares (GEPAR) |
 
 ---
 
 ### Stack Tecnológico
 
-**IA & Visión por Computador**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+#### Lenguajes
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
 
-**Sistemas Embebidos, Robótica & Hardware**  
-![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![CanMV K230](https://img.shields.io/badge/CanMV_K230-Edge_AI-2E7D32?style=flat-square)
-![XBee](https://img.shields.io/badge/XBee-Telemetr%C3%ADa-00897B?style=flat-square)
-![Eagle](https://img.shields.io/badge/Autodesk_Eagle-PCB-0696D7?style=flat-square)
-![FlatCAM](https://img.shields.io/badge/FlatCAM-CNC_PCB-455A64?style=flat-square)
+#### IA & Visión por Computador
+![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=black)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 
-**Desarrollo de Software & Interfaces**  
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+#### Robótica, Embebidos & Hardware
+![ROS 2](https://img.shields.io/badge/ROS_2-%2322314E.svg?style=for-the-badge&logo=ros&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-%2300979D.svg?style=for-the-badge&logo=Arduino&logoColor=white)
+![CanMV K230](https://img.shields.io/badge/CanMV_K230-Edge_AI-%232E7D32.svg?style=for-the-badge)
+![XBee](https://img.shields.io/badge/XBee-Telemetr%C3%ADa-%2300897B.svg?style=for-the-badge)
+![Autodesk Eagle](https://img.shields.io/badge/Autodesk_Eagle-PCB-%230696D7.svg?style=for-the-badge)
+![FlatCAM](https://img.shields.io/badge/FlatCAM-CNC_PCB-%23455A64.svg?style=for-the-badge)
+
+#### Software, Móvil & Herramientas
+![Android Studio](https://img.shields.io/badge/Android%20Studio-%233DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
+![Qt](https://img.shields.io/badge/PyQt5-%2341CD52.svg?style=for-the-badge&logo=qt&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
