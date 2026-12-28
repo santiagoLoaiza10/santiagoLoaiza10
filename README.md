@@ -3,13 +3,13 @@
 <h1>¡Hola! Soy Santiago Castaño Loaiza <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"></h1>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=10B981&center=true&vCenter=true&width=760&height=36&lines=Ingenier%C3%ADa+Electr%C3%B3nica+%40+Universidad+de+Antioquia;Investigador+%40+Grupo+GEPAR;Visi%C3%B3n+por+Computador+%7C+Edge+AI+%7C+Rob%C3%B3tica+(ROS+2);Sistemas+Embebidos+%7C+Dise%C3%B1o+PCB+%7C+Software+DNDA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=10B981&center=true&vCenter=true&width=760&height=36&lines=Ingenier%C3%ADa+Electr%C3%B3nica+%40+Universidad+de+Antioquia;Investigador+%40+Grupo+GEPAR+%7C+CanSat+Virginia+2026;Machine+Learning+%7C+Visi%C3%B3n+por+Computador+%7C+Data+Science;Sistemas+Embebidos+%7C+Rob%C3%B3tica+(ROS+2)+%7C+Software+DNDA" alt="Typing SVG" />
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/TU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/santiagocasta%C3%B1ol/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://TU-CVLAC"><img src="https://img.shields.io/badge/CvLAC_Minciencias-%231B5E20.svg?style=for-the-badge&logo=googlescholar&logoColor=white" alt="CvLAC" /></a>
-  <a href="mailto:TU-CORREO"><img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="mailto:castanoloaizasantiago@gmail.com"><img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 </div>
@@ -18,12 +18,11 @@
 
 ### Sobre mí
 
-Estudiante de últimos semestres de **Ingeniería Electrónica** en la **Universidad de Antioquia (UdeA)** e investigador en el **Grupo de Investigación GEPAR** (Medellín, Colombia).
+Estudiante de **Ingeniería Electrónica** en la **Universidad de Antioquia (UdeA)** e investigador en el **Grupo de Investigación GEPAR** (Medellín, Colombia). Integro **Machine Learning, Visión por Computador, Data Science y Sistemas Embebidos** para llevar soluciones desde el modelado hasta prototipos físicos reales.
 
-Me especializo en llevar soluciones de **Visión por Computador, Edge AI y Robótica** a prototipos físicos funcionales, integrando el ciclo completo:
-- **Inteligencia Artificial y Visión Artificial:** Deep Learning (MobileNetV2, OpenCV), adquisición de datasets y despliegue en tiempo real.
-- **Sistemas Embebidos y Robótica:** ROS 2 / micro-ROS, ESP32, Raspberry Pi, CanMV K230, LiDAR, telemetría XBee, diseño digital (VHDL/Verilog) y diseño de PCBs (Altium Designer / Eagle / FlatCAM CNC).
-- **Software de Ingeniería:** aplicaciones de escritorio en Python/PyQt5, aplicaciones móviles Android/Kotlin y modelado en MATLAB/Simulink.
+- **Inteligencia Artificial & Datos:** Deep Learning (MobileNetV2), Procesamiento Digital de Imágenes (OpenCV), reconocimiento de hablante y análisis de datos.
+- **Embebidos, Robótica & Aeroespacial:** ROS 2 / micro-ROS, ESP32, Raspberry Pi, CanMV K230, LiDAR, telemetría XBee, VHDL/Verilog y diseño PCB (Altium Designer / Eagle / FlatCAM).
+- **Liderazgo técnico y docencia:** Monitor de Ecuaciones Diferenciales (UdeA) y Tutor de Matemáticas, Física e Ingeniería (Fundación Antivirus), creando herramientas computacionales en Python, MATLAB y Maxima.
 
 > **Propiedad Intelectual:** Los proyectos desarrollados junto al grupo **GEPAR** pertenecen a la **Universidad de Antioquia** y cuentan con **registro de software ante la DNDA**. Por esta razón, los repositorios showcase de mi perfil documentan la arquitectura, decisiones de ingeniería, resultados y mi contribución como co-desarrollador sin exponer el código fuente propietario.
 
@@ -35,9 +34,16 @@ Me especializo en llevar soluciones de **Visión por Computador, Edge AI y Robó
 | :--- | :--- | :--- | :--- |
 | **Trash Selector** | Edge AI & Visión por Computador | Python, TensorFlow/Keras (MobileNetV2), CanMV K230, UART, PyQt5 | Clasificador de residuos en vivo (`float32` en PC + cámara K230, Active Learning) · **Registro DNDA** |
 | **Visual Meter** | Visión Artificial & Metrología | Kotlin, Android, OpenCV, YDLidar GS2 | Medición dimensional asistida para entorno industrial · **Renault Transformation Day 2026** · **Registro DNDA** |
-| **Phoenix CanSat (#1007)** | Aeroespacial & Telemetría | Python, PyQt5, PyQtGraph, XBee, Eagle, FlatCAM (CNC) | Estación terrena en tiempo real, PCBs 2 pisos y Recovery Beacon · **CanSat Competition 2026** · **Registro DNDA** |
+| **Phoenix CanSat (#1007)** | Aeroespacial & Telemetría | Python, PyQt5, PyQtGraph, XBee, Eagle, FlatCAM (CNC) | Estación terrena en tiempo real, PCBs 2 pisos y Recovery Beacon · **CanSat Competition 2026 (Virginia, EE. UU. — AAS/NASA)** · **Registro DNDA** |
 | **SmartCar** | Robótica Autónoma | ROS 2, micro-ROS, Python, Arduino | Navegación autónoma, control y fusión de sensores por nodos ROS 2 |
+| **AGROBOT** | Robótica Agrícola | Electrónica, Diseño Mecánico, Prototipado | Prototipo robótico funcional para transporte de maquinaria en el sector floricultor |
 | **Antares CanSat 2027** | Aeroespacial *(en curso)* | Python, Embebidos, Telemetría | Misión PocketQube — Equipo Antares (GEPAR) |
+
+---
+
+### Certificaciones Técnicas
+- **CanSat Competition 2026 – Certificate of Completion** — *American Astronautical Society (AAS) & NASA* (Virginia, EE. UU., Jul. 2026)
+- **Bootcamp de Inteligencia Artificial** — *Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC)* (Dic. 2024 · ID: `YA4KX1D7SN`)
 
 ---
 
@@ -52,12 +58,14 @@ Me especializo en llevar soluciones de **Visión por Computador, Edge AI y Robó
 ![VHDL / Verilog](https://img.shields.io/badge/VHDL%20%2F%20Verilog-%234B0082.svg?style=for-the-badge)
 ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
 
-#### IA & Visión por Computador
+#### IA, Data Science & Visión por Computador
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=black)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 
 #### Robótica, Embebidos & Diseño PCB
 ![ROS 2](https://img.shields.io/badge/ROS_2-%2322314E.svg?style=for-the-badge&logo=ros&logoColor=white)
