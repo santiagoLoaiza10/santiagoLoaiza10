@@ -2,16 +2,15 @@
 
 <h1>¡Hola! Soy Santiago Castaño Loaiza <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"></h1>
 
-<a href="https://github.com/santiagoLoaiza10">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=10B981&center=true&vCenter=true&width=760&lines=Ingenier%C3%ADa+Electr%C3%B3nica+%40+Universidad+de+Antioquia;Investigador+%40+Grupo+GEPAR;Visi%C3%B3n+por+Computador+%7C+Edge+AI+%7C+Rob%C3%B3tica+(ROS+2);Sistemas+Embebidos+%7C+Dise%C3%B1o+PCB+%7C+Software+DNDA" alt="Typing SVG" />
-</a>
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=10B981&center=true&vCenter=true&width=760&height=36&lines=Ingenier%C3%ADa+Electr%C3%B3nica+%40+Universidad+de+Antioquia;Investigador+%40+Grupo+GEPAR;Visi%C3%B3n+por+Computador+%7C+Edge+AI+%7C+Rob%C3%B3tica+(ROS+2);Sistemas+Embebidos+%7C+Dise%C3%B1o+PCB+%7C+Software+DNDA" alt="Typing SVG" />
+</p>
 
-<br/><br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-LINKEDIN)
-[![CvLAC](https://img.shields.io/badge/CvLAC_Minciencias-%231B5E20.svg?style=for-the-badge&logo=googlescholar&logoColor=white)](https://TU-CVLAC)
-[![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU-CORREO)
-![Visitas](https://komarev.com/ghpvc/?username=santiagoLoaiza10&label=Visitas&color=0e75b6&style=for-the-badge)
+<p>
+  <a href="https://www.linkedin.com/in/TU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://TU-CVLAC"><img src="https://img.shields.io/badge/CvLAC_Minciencias-%231B5E20.svg?style=for-the-badge&logo=googlescholar&logoColor=white" alt="CvLAC" /></a>
+  <a href="mailto:TU-CORREO"><img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
 
 </div>
 
